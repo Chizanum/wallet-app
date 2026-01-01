@@ -1,0 +1,1 @@
+export const API_URL = 'https://wallet-nrlm.onrender.com/api';
